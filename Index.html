@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shenaningans Roulette</title>
+    <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <video id="secret-video" src="imgs/67.mp4" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; object-fit:cover; z-index:10001;"></video>
+    <audio id="spin-sound" src="imgs/feijão-com-farinha-louder-made-with-Voicemod.mp3"></audio>
+    <audio id ="nightmare" src="imgs/67nght.mp3"></audio>
+    <img src="imgs/sukunafucked.webp" id="sukuna-jumpscare" alt="Sukuna">
+
+    <div class="mascot-container">
+        <img src="imgs/tuffbabygif.gif" class="mascot baby" alt="Tuff Baby">
+        <img src="imgs/crona-plush.png" class="mascot crona" alt="Crona">
+        <img src="imgs/kamiplush.png" class="mascot kami" alt="Kami">
+        <img src="imgs/klenzplush.png" class="mascot klenz" alt="Klenz">
+    </div>
+
+    <div class="overlay"></div>
+
+    <header>
+        <h1 class="glitch-title">Champions League Shenaningans</h1>
+        <div class="subtitle">que comece a patifaria</div>
+    </header>
+
+    <main class="main-layout">
+        <section class="roulette-wrapper">
+            <div class="roulette-card neon-purple" id="card-players">
+                <div class="card-header">Sigmas</div>
+                <div class="display-box" id="people-result">???</div>
+                <button class="spin-btn" onclick="spinRoulette('people')">SPIN</button>
+            </div>
+
+            <div class="roulette-card neon-purple" id="card-chars">
+                <div class="card-header">Characters</div>
+                <div class="display-box" id="character-result">???</div>
+                <button class="spin-btn btn-alt" onclick="spinRoulette('character')">SPIN maldito</button>
+            </div>
+        </section>
+
+        <div class="controls">
+            <button class="reset-btn-small" onclick="resetRoulette()">RESET RESULTS</button>
+        </div>
+
+        <section class="leaderboard-section">
+    <div class="leaderboard-title">TUFF LEADERBOARD</div>
+    <div id="people-leaderboard">
+        </div>
+    <button class="lb-reset-btn" onclick="resetLeaderboard()">RESET RECORDS</button>
+    </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
